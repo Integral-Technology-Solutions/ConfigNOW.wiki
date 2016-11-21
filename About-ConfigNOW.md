@@ -1,5 +1,5 @@
 
-#                                Launch Environments in Minutes, Not Days  
+#                                ### Launch Environments in Minutes, Not Days  
 
 ConfigNOW offers a modern approach to establishing and managing environments built on Oracle Fusion Middleware (OFM), Red Hat JBoss & Apache Tomcat. It allows DevOps staff to build new environments rapidly and manage environments reliably, by using inherited, extendable templates.
 
