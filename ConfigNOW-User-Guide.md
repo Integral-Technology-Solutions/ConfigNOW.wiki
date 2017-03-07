@@ -1,4 +1,4 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"<![endif]-->
+<html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
@@ -46,7 +46,7 @@ w\:* {behavior:url(#default#VML);}
   <o:RelyOnVML/>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml>
+</xml><![endif]-->
 <link rel=dataStoreItem href="ConfigNow%20User%20Guide.docx_files/item0001.xml"
 target="ConfigNow%20User%20Guide.docx_files/props0002.xml">
 <link rel=dataStoreItem href="ConfigNow%20User%20Guide.docx_files/item0003.xml"
@@ -91,7 +91,7 @@ href="ConfigNow%20User%20Guide.docx_files/colorschememapping.xml">
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
-   <m:brkBinSub m:val="--"/>
+   <m:brkBinSub m:val="&#45;-"/>
    <m:smallFrac m:val="off"/>
    <m:dispDef/>
    <m:lMargin m:val="0"/>
@@ -2063,7 +2063,7 @@ ul
 	{margin-bottom:0cm;}
 -->
 </style>
-
+<!--[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -2110,17 +2110,160 @@ table.MsoTableGrid
 	mso-hansi-theme-font:minor-latin;
 	mso-fareast-language:EN-US;}
 </style>
-<!--[if gte mso 9]><xml>
+<![endif]--><!--[if gte mso 9]><xml>
  <o:shapedefaults v:ext="edit" spidmax="44034"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <o:shapelayout v:ext="edit">
   <o:idmap v:ext="edit" data="1"/>
- </o:shapelayout></xml>
+ </o:shapelayout></xml><![endif]-->
 </head>
 
 <body lang=EN-AU link=blue vlink=purple style='tab-interval:36.0pt'>
 
+<div class=WordSection1>
 
+<p class=MsoNormal align=left style='margin-top:0cm;margin-right:0cm;
+margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><v:shapetype
+ id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
+ path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="Picture_x0020_5" o:spid="_x0000_s1032" type="#_x0000_t75"
+ style='position:absolute;margin-left:-71.75pt;margin-top:-105.3pt;width:595.15pt;
+ height:841.45pt;z-index:-4;visibility:visible'>
+ <v:imagedata src="ConfigNow%20User%20Guide.docx_files/image001.jpg" o:title=""/>
+</v:shape><v:shapetype id="_x0000_t202" coordsize="21600,21600" o:spt="202"
+ path="m,l,21600r21600,l21600,xe">
+ <v:stroke joinstyle="miter"/>
+ <v:path gradientshapeok="t" o:connecttype="rect"/>
+</v:shapetype><v:shape id="Text_x0020_Box_x0020_9" o:spid="_x0000_s1026"
+ type="#_x0000_t202" style='position:absolute;margin-left:-9pt;margin-top:354.75pt;
+ width:490.5pt;height:154.5pt;z-index:4;visibility:visible' o:gfxdata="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
+" stroked="f" strokecolor="white [3212]">
+ <v:fill opacity="0"/>
+ <v:textbox>
+  <![if !mso]>
+  <table cellpadding=0 cellspacing=0 width="100%">
+   <tr>
+    <td><![endif]>
+    <div>
+    <p class=MsoNormal align=right style='text-align:right'><span
+    style='font-size:48.0pt;font-family:"Futura PT Bold","sans-serif";
+    color:white;mso-themecolor:background1'>ConfigNOW<o:p></o:p></span></p>
+    </div>
+    <![if !mso]></td>
+   </tr>
+  </table>
+  <![endif]></v:textbox>
+</v:shape><v:shape id="_x0000_s1027" type="#_x0000_t202" style='position:absolute;
+ margin-left:-8.5pt;margin-top:510pt;width:490.5pt;height:51pt;z-index:5;
+ visibility:visible' o:gfxdata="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
+" stroked="f" strokecolor="white [3212]">
+ <v:fill opacity="0"/>
+ <v:textbox>
+  <![if !mso]>
+  <table cellpadding=0 cellspacing=0 width="100%">
+   <tr>
+    <td><![endif]>
+    <div>
+    <p class=MsoNormal align=right style='text-align:right'><span
+    style='font-size:24.0pt;font-family:"Futura PT Bold","sans-serif";
+    color:white;mso-themecolor:background1'>User Guide<o:p></o:p></span></p>
+    <p class=MsoNormal align=right style='text-align:right'><span
+    style='font-size:24.0pt;font-family:"Futura PT Bold","sans-serif";
+    color:white;mso-themecolor:background1'>SubLine Tqwo<o:p></o:p></span></p>
+    </div>
+    <![if !mso]></td>
+   </tr>
+  </table>
+  <![endif]></v:textbox>
+</v:shape><v:shape id="Picture_x0020_6" o:spid="_x0000_s1031" type="#_x0000_t75"
+ style='position:absolute;margin-left:-71.7pt;margin-top:-105pt;width:595.25pt;
+ height:246.3pt;z-index:3;visibility:visible'>
+ <v:imagedata src="ConfigNow%20User%20Guide.docx_files/image002.png" o:title=""/>
+</v:shape>weblog </p>
+
+<p class=MsoNormal align=left style='margin-top:0cm;margin-right:0cm;
+margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p>&nbsp;</o:p></p>
+
+</div>
 
 <span style='font-size:12.0pt;mso-bidi-font-size:11.0pt;line-height:115%;
 font-family:"Futura PT Bold","sans-serif";mso-fareast-font-family:"Times New Roman";
@@ -2132,7 +2275,7 @@ clear=all style='page-break-before:always;mso-break-type:section-break'>
 
 <div class=WordSection2>
 
-<p class=MsoNormal><a name="_Toc315960551"><o:p> </o:p></a></p>
+<p class=MsoNormal><a name="_Toc315960551"><o:p>&nbsp;</o:p></a></p>
 
 <p class=TOCHeading1><span style='mso-bookmark:_Toc315960551'>TABLE OF CONTENTS</span></p>
 
@@ -2142,7 +2285,7 @@ clear=all style='page-break-before:always;mso-break-type:section-break'>
  style='mso-bookmark:_Toc315960551'></span><!--[if supportFields]><span
  style='mso-bookmark:_Toc315960551'></span><span style='mso-element:field-begin'></span><span
  style='mso-bookmark:_Toc315960551'><span style='mso-spacerun:yes'> </span>TOC
- \o "1-3" \f \h \z </span><span style='mso-bookmark:_Toc315960551'><span
+ \o &quot;1-3&quot; \f \h \z </span><span style='mso-bookmark:_Toc315960551'><span
  style='mso-bidi-font-size:20.0pt'><span style='mso-element:field-separator'></span></span></span><![endif]--><span
  style='mso-bookmark:_Toc315960551'></span><a href="#_Toc318896755"><span
  style='mso-bookmark:_Toc315960551'><span style='color:red'>1</span></span><span
@@ -2712,7 +2855,7 @@ clear=all style='page-break-before:always;mso-break-type:section-break'>
  normal'><o:p></o:p></span></span></p>
  <p class=MsoNormal><span style='mso-bookmark:_Toc315960551'></span><!--[if supportFields]><span
  style='mso-bookmark:_Toc315960551'></span><span style='mso-element:field-end'></span><![endif]--><span
- style='mso-bookmark:_Toc315960551'><o:p> </o:p></span></p>
+ style='mso-bookmark:_Toc315960551'><o:p>&nbsp;</o:p></span></p>
 </w:Sdt>
 
 <p class=MsoNormal align=left style='margin-top:0cm;margin-right:0cm;
@@ -2737,7 +2880,7 @@ style='mso-bookmark:_Toc317833096'><span style='mso-bookmark:_Toc317835020'><spa
 style='mso-bookmark:_Toc317835274'><span style='mso-bookmark:_Toc317836048'><span
 style='mso-bookmark:_Toc318896172'><a name="_Toc318896755"><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span
-style='mso-list:Ignore'>1<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Welcome to ConfigNOW</a></span></span></span></span></span></span></span></h1>
 
 <p class=MsoNormal>ConfigNOW is all about providing a way to automate important
@@ -2808,19 +2951,19 @@ style='mso-bookmark:_Toc317835021'><span style='mso-bookmark:_Toc317835275'><spa
 style='mso-bookmark:_Toc317836049'><span style='mso-bookmark:_Toc318896173'><span
 style='mso-bookmark:_Toc318896756'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>2<span style='font:7.0pt "Times New Roman"'>      
+Ignore'>2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>ConfigNOW Notes</span></span></span></span></span></span></span></a></h1>
 
 <p class=MsoNormal>Please note that this release of ConfigNOW has the following
 caveats:</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:0cm;margin-right:0cm;
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l3 level1 lfo29'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Clustering and high availability, while
 supported, have had limited testing</p>
 
@@ -2828,7 +2971,7 @@ supported, have had limited testing</p>
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l3 level1 lfo29'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>The only platforms tested on are Windows and
 Linux</p>
 
@@ -2836,20 +2979,20 @@ Linux</p>
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l3 level1 lfo29'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>WLST commands are not supported by plug-ins or
 validators</p>
 
 <p class=MsoNormal>The following new features have been included as part of the
 final 4.1 release:</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:0cm;margin-right:0cm;
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l17 level1 lfo30'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Support for Oracle Service Bus 10g and 11g
 installation</p>
 
@@ -2857,21 +3000,21 @@ installation</p>
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l17 level1 lfo30'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Support for SOA Suite 11g patch set installation</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-top:0cm;margin-right:0cm;
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l17 level1 lfo30'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Support for 64bit WebLogic installation</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-top:0cm;margin-right:0cm;
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l17 level1 lfo30'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Support for encrypting passwords in the property
 files</p>
 
@@ -2879,7 +3022,7 @@ files</p>
 margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-indent:-18.0pt;
 mso-list:l17 level1 lfo30'><![if !supportLists]><span style='font-family:Symbol;
 mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Support for global properties, which are
 properties that are available to all commands.</p>
 
@@ -2905,7 +3048,7 @@ style='mso-bookmark:_Toc317835022'><span style='mso-bookmark:_Toc317835276'><spa
 style='mso-bookmark:_Toc317836050'><span style='mso-bookmark:_Toc318896174'><span
 style='mso-bookmark:_Toc318896757'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3<span style='font:7.0pt "Times New Roman"'>      
+Ignore'>3<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Key ConfigNOW Concepts</span></span></span></span></span></span></span></a></h1>
 
 <p class=MsoNormal>ConfigNOW is built up of three main concepts:</p>
@@ -2914,7 +3057,7 @@ Ignore'>3<span style='font:7.0pt "Times New Roman"'>      
 0cm;margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l1 level1 lfo28'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Property files - which define entire WebLogic
 based environments</p>
 
@@ -2922,7 +3065,7 @@ based environments</p>
 margin-right:0cm;margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l1 level1 lfo28'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Validator - which validates the property files
 as they are used to ensure that they are correct</p>
 
@@ -2930,12 +3073,12 @@ as they are used to ensure that they are correct</p>
 0cm;margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l1 level1 lfo28'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Command -<span style='mso-spacerun:yes'> 
 </span>there are inbuilt commands, plus you can dynamically and easily add your
 own commands to ConfigNOW to build specific components of your environment</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><v:shape id="_x0000_i1025" type="#_x0000_t75" style='width:469.5pt;
  height:247.5pt' o:ole="">
@@ -2946,9 +3089,9 @@ own commands to ConfigNOW to build specific components of your environment</p>
  </o:OLEObject>
 </xml><![endif]--></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <span style='font-size:11.0pt;mso-bidi-font-size:12.0pt;font-family:"Futura PT Light","sans-serif";
 mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:"Times New Roman";
@@ -2960,7 +3103,7 @@ clear=all style='mso-special-character:line-break;page-break-before:always'>
 mso-ascii-theme-font:major-latin;mso-fareast-font-family:"Times New Roman";
 mso-fareast-theme-font:major-fareast;mso-hansi-theme-font:major-latin;
 mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:major-bidi;
-color:#4F81BD;mso-themecolor:accent1'><o:p> </o:p></span></b></p>
+color:#4F81BD;mso-themecolor:accent1'><o:p>&nbsp;</o:p></span></b></p>
 
 <h2><a name="_Toc318896758"></a><a name="_Toc318896175"></a><a
 name="_Toc317836051"></a><a name="_Toc317835277"></a><a name="_Toc317835023"></a><a
@@ -2970,7 +3113,7 @@ style='mso-bookmark:_Toc317835023'><span style='mso-bookmark:_Toc317835277'><spa
 style='mso-bookmark:_Toc317836051'><span style='mso-bookmark:_Toc318896175'><span
 style='mso-bookmark:_Toc318896758'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3.1<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>Property
+Ignore'>3.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>Property
 Files Defining Configurations</span></span></span></span></span></span></span></a></h2>
 
 <p class=MsoNormal>ConfigNOW uses the concept of defining an entire environment
@@ -2989,7 +3132,7 @@ mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin'><o:p></o:p><
 
 <p class=MsoNormal><span class=CodeChar><span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-minor-latin'><o:p> </o:p></span></span></p>
+minor-latin'><o:p>&nbsp;</o:p></span></span></p>
 
 <p class=MsoNormal><span class=CodeChar><span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
@@ -2998,7 +3141,7 @@ minor-latin'>[CFGNOW_HOME]/config/templates/soa11g_template.properties</span></s
 
 <p class=MsoNormal>file as an example.</p>
 
-<p class=MsoNormal style='margin-left:1.0cm'><span style='font-family:"Courier New"'><o:p> </o:p></span></p>
+<p class=MsoNormal style='margin-left:1.0cm'><span style='font-family:"Courier New"'><o:p>&nbsp;</o:p></span></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -3016,7 +3159,7 @@ minor-latin'>[CFGNOW_HOME]/config/templates/soa11g_template.properties</span></s
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>######################################################################</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>######################################</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -3028,7 +3171,7 @@ minor-latin'>[CFGNOW_HOME]/config/templates/soa11g_template.properties</span></s
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>wls.name=wlserver_10.3</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>soa.name=soa</p>
   </div>
@@ -3036,7 +3179,7 @@ minor-latin'>[CFGNOW_HOME]/config/templates/soa11g_template.properties</span></s
  </tr>
 </table>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>Note how some properties such as <span class=CodeChar><span
 style='font-size:10.0pt;mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;
@@ -3053,7 +3196,7 @@ to set their values using other properties.</p>
 many out of the box. The full list of properties can be found in the <i
 style='mso-bidi-font-style:normal'>ConfigNOW Properties Reference.</i></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <span style='font-size:11.0pt;mso-bidi-font-size:12.0pt;font-family:"Futura PT Light","sans-serif";
 mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:"Times New Roman";
@@ -3065,7 +3208,7 @@ clear=all style='mso-special-character:line-break;page-break-before:always'>
 mso-ascii-theme-font:major-latin;mso-fareast-font-family:"Times New Roman";
 mso-fareast-theme-font:major-fareast;mso-hansi-theme-font:major-latin;
 mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:major-bidi;
-color:#4F81BD;mso-themecolor:accent1'><o:p> </o:p></span></b></p>
+color:#4F81BD;mso-themecolor:accent1'><o:p>&nbsp;</o:p></span></b></p>
 
 <h3><a name="_Toc318896759"></a><a name="_Toc318896176"></a><a
 name="_Toc317836052"></a><a name="_Toc317835278"></a><a name="_Toc317835024"></a><a
@@ -3075,7 +3218,7 @@ style='mso-bookmark:_Toc317835024'><span style='mso-bookmark:_Toc317835278'><spa
 style='mso-bookmark:_Toc317836052'><span style='mso-bookmark:_Toc318896176'><span
 style='mso-bookmark:_Toc318896759'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3.1.1<span style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Built
+Ignore'>3.1.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Built
 in Properties and Reserved Properties</span></span></span></span></span></span></span></a></h3>
 
 <p class=MsoNormal><span style='mso-bookmark:_Toc317611892'><span
@@ -3099,7 +3242,7 @@ ConfigNOW are:</span></span></span></span></span></span></span></span></p>
 style='mso-bookmark:_Toc317833046'><span style='mso-bookmark:_Toc317833100'><span
 style='mso-bookmark:_Toc317835024'><span style='mso-bookmark:_Toc317835278'><span
 style='mso-bookmark:_Toc317836052'><span style='mso-bookmark:_Toc318896176'><span
-style='mso-bookmark:_Toc318896759'><o:p> </o:p></span></span></span></span></span></span></span></span></p>
+style='mso-bookmark:_Toc318896759'><o:p>&nbsp;</o:p></span></span></span></span></span></span></span></span></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0 width=574
  style='width:430.65pt;border-collapse:collapse;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -3193,7 +3336,7 @@ style='mso-bookmark:_Toc318896759'><o:p> </o:p></span></span></span></span></sp
   style='mso-bookmark:_Toc317833046'><span style='mso-bookmark:_Toc317833100'><span
   style='mso-bookmark:_Toc317835024'><span style='mso-bookmark:_Toc317835278'><span
   style='mso-bookmark:_Toc317836052'><span style='mso-bookmark:_Toc318896176'><span
-  style='mso-bookmark:_Toc318896759'><span style='font-family:"Courier New"'><o:p> </o:p></span></span></span></span></span></span></span></span></span></p>
+  style='mso-bookmark:_Toc318896759'><span style='font-family:"Courier New"'><o:p>&nbsp;</o:p></span></span></span></span></span></span></span></span></span></p>
   </td>
   <span style='mso-bookmark:_Toc317611892'><span style='mso-bookmark:_Toc317833046'><span
   style='mso-bookmark:_Toc317833100'><span style='mso-bookmark:_Toc317835024'><span
@@ -3249,7 +3392,7 @@ style='mso-bookmark:_Toc318896759'><o:p> </o:p></span></span></span></span></sp
   style='mso-bookmark:_Toc317833046'><span style='mso-bookmark:_Toc317833100'><span
   style='mso-bookmark:_Toc317835024'><span style='mso-bookmark:_Toc317835278'><span
   style='mso-bookmark:_Toc317836052'><span style='mso-bookmark:_Toc318896176'><span
-  style='mso-bookmark:_Toc318896759'><o:p> </o:p></span></span></span></span></span></span></span></span></p>
+  style='mso-bookmark:_Toc318896759'><o:p>&nbsp;</o:p></span></span></span></span></span></span></span></span></p>
   </td>
   <span style='mso-bookmark:_Toc317611892'><span style='mso-bookmark:_Toc317833046'><span
   style='mso-bookmark:_Toc317833100'><span style='mso-bookmark:_Toc317835024'><span
@@ -3305,7 +3448,7 @@ style='mso-bookmark:_Toc318896759'><o:p> </o:p></span></span></span></span></sp
   style='mso-bookmark:_Toc317833046'><span style='mso-bookmark:_Toc317833100'><span
   style='mso-bookmark:_Toc317835024'><span style='mso-bookmark:_Toc317835278'><span
   style='mso-bookmark:_Toc317836052'><span style='mso-bookmark:_Toc318896176'><span
-  style='mso-bookmark:_Toc318896759'><o:p> </o:p></span></span></span></span></span></span></span></span></p>
+  style='mso-bookmark:_Toc318896759'><o:p>&nbsp;</o:p></span></span></span></span></span></span></span></span></p>
   </td>
   <span style='mso-bookmark:_Toc317611892'><span style='mso-bookmark:_Toc317833046'><span
   style='mso-bookmark:_Toc317833100'><span style='mso-bookmark:_Toc317835024'><span
@@ -3365,14 +3508,14 @@ style='mso-bookmark:_Toc317833046'><span style='mso-bookmark:_Toc317833100'><spa
 style='mso-bookmark:_Toc317835024'><span style='mso-bookmark:_Toc317835278'><span
 style='mso-bookmark:_Toc317836052'><span style='mso-bookmark:_Toc318896176'><span
 style='mso-bookmark:_Toc318896759'><span style='mso-fareast-font-family:"Times New Roman";
-mso-fareast-theme-font:major-fareast'><o:p> </o:p></span></span></span></span></span></span></span></span></span></p>
+mso-fareast-theme-font:major-fareast'><o:p>&nbsp;</o:p></span></span></span></span></span></span></span></span></span></p>
 
 <h3><span style='mso-bookmark:_Toc317611892'><span style='mso-bookmark:_Toc317833046'><span
 style='mso-bookmark:_Toc317833100'><span style='mso-bookmark:_Toc317835024'><span
 style='mso-bookmark:_Toc317835278'><span style='mso-bookmark:_Toc317836052'><span
 style='mso-bookmark:_Toc318896176'><span style='mso-bookmark:_Toc318896759'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span
-style='mso-list:Ignore'>3.1.2<span style='font:7.0pt "Times New Roman"'>   
+style='mso-list:Ignore'>3.1.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Property Inheritance: Saving Your Time</span></span></span></span></span></span></span></span></h3>
 
 <p class=MsoNormal>The key to getting consistent and repeatable installations
@@ -3397,15 +3540,15 @@ page-break-before:always'>
 </span>
 
 <p class=MsoNormal align=left style='margin-top:0cm;margin-right:0cm;
-margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p> </o:p></p>
+margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>For example, consider the simple domain template located in:</p>
 
 <p class=Code>[CFGNOW_HOME]/config/environments/local/simple.properties</p>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -3419,7 +3562,7 @@ margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p> </
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>base=config/templates/wl_as_template.properties</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>wls.oracle.home=c:/oracle/middleware</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -3427,7 +3570,7 @@ margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p> </
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>wls.domain.javahome=${wls.oracle.home}/jrockit_160_05</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>wls.domain.dir=${wls.oracle.home}/domains</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -3437,7 +3580,7 @@ margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p> </
  </tr>
 </table>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>The <span class=CodeChar><span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt'>simple.properties</span></span> template defines the
@@ -3452,17 +3595,17 @@ while at the same time referencing many of the properties through the use of
 the curly brackets, for example <span class=CodeChar><span style='font-size:
 10.0pt;mso-bidi-font-size:12.0pt'>${wls.oracle.home}</span></span>.</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal style='margin-top:0cm'>There are two key advantages in using
 this approach:</p>
 
-<p class=MsoNormal style='margin-top:0cm'><o:p> </o:p></p>
+<p class=MsoNormal style='margin-top:0cm'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpFirst align=left style='margin-top:0cm;mso-add-space:
 auto;text-align:left;text-indent:-18.0pt;mso-list:l16 level1 lfo27'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>New environments can be created very
 quickly.<span style='mso-spacerun:yes'>  </span>For example as you can see
 above, creating a new WebLogic environment can be reduced to six lines of
@@ -3472,7 +3615,7 @@ configuration.</p>
 0cm;margin-bottom:10.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;line-height:115%;mso-list:l16 level1 lfo27'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Inheritance allows you to quickly and easily see
 the differences between environments.<span style='mso-spacerun:yes'>  </span>So
 for example when you get an issue in production that is not occurring in
@@ -3487,7 +3630,7 @@ example, setting a property of wls.oracle.home=? indicates that any properties
 file based off the template must explicitly define the wls.oracle.home
 property. </p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
  style='margin-left:-1.7pt;border-collapse:collapse;border:none;mso-border-alt:
@@ -3537,12 +3680,12 @@ property. </p>
   <p class=MsoNormal><span style='font-size:8.0pt;font-family:"Courier New"'>base=config/templates/wls_as_template.properties<o:p></o:p></span></p>
   <p class=MsoNormal style='margin-right:-7.95pt'><span style='font-size:8.0pt;
   font-family:"Courier New"'>wls.oracle.home=c:/oracle/middleware<o:p></o:p></span></p>
-  <p class=MsoNormal><span style='mso-bidi-font-size:11.0pt'><o:p> </o:p></span></p>
+  <p class=MsoNormal><span style='mso-bidi-font-size:11.0pt'><o:p>&nbsp;</o:p></span></p>
   </td>
  </tr>
 </table>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>ConfigNOW 4.1 has a second form of inheritance that allows
 you to not only inherit an entire property file as described above, but also
@@ -3557,7 +3700,7 @@ properties, for example in</p>
 
 <p class=Code>[CFGNOW_HOME]/config/templates/wl_as_template_stripped.properties</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -3584,7 +3727,7 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 </div>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>Notice how the properties start with the word ‘base’. This
 indicates that they are not a normal property, only one that can be inherited
@@ -3600,7 +3743,7 @@ instruct ConfigNOW to inherit from it</p>
 
 <p class=Code>[CFGNOW_HOME]/config/environments/dev/simple_inherit.properties</p>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -3612,7 +3755,7 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 </div>
 
 <p class=Code><span style='font-size:11.0pt;mso-bidi-font-size:12.0pt;
-font-family:"Futura PT Light","sans-serif"'><o:p> </o:p></span></p>
+font-family:"Futura PT Light","sans-serif"'><o:p>&nbsp;</o:p></span></p>
 
 <p class=Code><span style='font-size:11.0pt;mso-bidi-font-size:12.0pt;
 font-family:"Futura PT Light","sans-serif"'>Notice how this file has first
@@ -3620,7 +3763,7 @@ inherited all the properties from <o:p></o:p></span></p>
 
 <p class=Code>[CFGNOW_HOME]/config/templates/wl_as_template_stripped.properties</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>ConfigNOW uses a matching process to produce the new
 properties for you.<span style='mso-spacerun:yes'>  </span>It matches
@@ -3634,7 +3777,7 @@ Iterators (defined below) to further simplify your configuration. </p>
 
 <h3><![if !supportLists]><span style='mso-fareast-font-family:"Futura PT Bold";
 mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:Ignore'>3.1.3<span
-style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Iterators</h3>
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Iterators</h3>
 
 <p class=MsoNormal>Iterators allow you to simply create multiple copies of a
 set of properties. For example, rather than defining one machine for your
@@ -3647,7 +3790,7 @@ style='mso-spacerun:yes'>  </span>For example:</p>
 
 <p class=Code>[CFGNOW_HOME]/config/environments/dev/simple_inherit.properties</p>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -3674,7 +3817,7 @@ simple_inherit properties file:</p>
 
 <p class=Code>[CFGNOW_HOME]/config/environments/dev/simple_inherit.properties</p>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -3683,7 +3826,7 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 <p class=CodeBox># Iteration examples</p>
 
-<p class=CodeBox><o:p> </o:p></p>
+<p class=CodeBox><o:p>&nbsp;</o:p></p>
 
 <p class=CodeBox># Iterates from 0 to 2</p>
 
@@ -3691,7 +3834,7 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 <p class=CodeBox># wls.server.server%.listener.port=5432%</p>
 
-<p class=CodeBox><o:p> </o:p></p>
+<p class=CodeBox><o:p>&nbsp;</o:p></p>
 
 <p class=CodeBox># Iterates from 1 to 2</p>
 
@@ -3699,7 +3842,7 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 <p class=CodeBox># wls.server.server%.listener.port=5432%</p>
 
-<p class=CodeBox><o:p> </o:p></p>
+<p class=CodeBox><o:p>&nbsp;</o:p></p>
 
 <p class=CodeBox># Iterates the set 01, 02, 03, 04</p>
 
@@ -3719,7 +3862,7 @@ style='mso-bookmark:_Toc317835279'><span style='mso-bookmark:_Toc317835025'><spa
 style='mso-bookmark:_Toc317833101'><span style='mso-bookmark:_Toc317833047'><span
 style='mso-bookmark:_Toc317611893'><span style='mso-fareast-font-family:"Futura PT Bold";
 mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:Ignore'>3.2<span
-style='font:7.0pt "Times New Roman"'>   </span></span></span></span></span></span></span></span></span></span></span><![endif]><span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span></span></span></span></span></span></span></span></span><![endif]><span
 style='mso-bookmark:_Toc318896773'><span style='mso-bookmark:_Toc318896190'><span
 style='mso-bookmark:_Toc317836053'><span style='mso-bookmark:_Toc317835279'><span
 style='mso-bookmark:_Toc317835025'><span style='mso-bookmark:_Toc317833101'><span
@@ -3743,7 +3886,7 @@ style='mso-bookmark:_Toc317835026'><span style='mso-bookmark:_Toc317835280'><spa
 style='mso-bookmark:_Toc317836054'><span style='mso-bookmark:_Toc318896191'><span
 style='mso-bookmark:_Toc318896774'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3.3<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>Managing
+Ignore'>3.3<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>Managing
 Passwords</span></span></span></span></span></span></span></a></h2>
 
 <p class=MsoNormal>The properties files you use to provide complete
@@ -3759,7 +3902,7 @@ style='mso-bookmark:_Toc317835027'><span style='mso-bookmark:_Toc317835281'><spa
 style='mso-bookmark:_Toc317836055'><span style='mso-bookmark:_Toc318896192'><span
 style='mso-bookmark:_Toc318896775'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3.3.1<span style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Password
+Ignore'>3.3.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Password
 Prompting</span></span></span></span></span></span></span></a></h3>
 
 <p class=MsoNormal>Passwords can be left with an empty value and provided that
@@ -3780,7 +3923,7 @@ style='mso-bookmark:_Toc317835028'><span style='mso-bookmark:_Toc317835282'><spa
 style='mso-bookmark:_Toc317836056'><span style='mso-bookmark:_Toc318896193'><span
 style='mso-bookmark:_Toc318896776'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3.3.2<span style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Password
+Ignore'>3.3.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Password
 Encryption</span></span></span></span></span></span></span></a></h3>
 
 <p class=MsoNormal>ConfigNOW can also encrypt all passwords stored in the
@@ -3791,7 +3934,7 @@ Once the <span class=CodeChar><span style='font-size:10.0pt;mso-bidi-font-size:
 command has been used to encrypt passwords for a given properties file, they
 will appear similar to the following: </p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -3810,7 +3953,7 @@ style='mso-bookmark:_Toc317835029'><span style='mso-bookmark:_Toc317835283'><spa
 style='mso-bookmark:_Toc317836057'><span style='mso-bookmark:_Toc318896194'><span
 style='mso-bookmark:_Toc318896777'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>3.4<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>Where
+Ignore'>3.4<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>Where
 To Get More Information</span></span></span></span></span></span></span></a></h2>
 
 <p class=MsoNormal>Integral provides support for the ConfigNOW product through
@@ -3832,7 +3975,7 @@ question, you can contact us via phone on one of the following numbers:</p>
 <p class=MsoNoSpacing><b style='mso-bidi-font-weight:normal'><span
 style='mso-bidi-font-size:12.0pt;font-family:"Futura PT Bold","sans-serif";
 mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:"Times New Roman";
-mso-ansi-language:EN-AU'><o:p> </o:p></span></b></p>
+mso-ansi-language:EN-AU'><o:p>&nbsp;</o:p></span></b></p>
 
 <p class=MsoNoSpacing style='margin-left:36.0pt'><span style='mso-bidi-font-size:
 12.0pt;font-family:"Futura PT Bold","sans-serif";mso-fareast-font-family:"Times New Roman";
@@ -3845,7 +3988,7 @@ style='mso-spacerun:yes'>  </span>474<o:p></o:p></span></p>
 mso-bidi-font-family:"Times New Roman";mso-ansi-language:EN-AU'>Brisbane
 office: +61 (0) 7 3839 1477<o:p></o:p></span></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>Please note that unless you have a 24x7 support arrangement
 with Integral, support is only available 9am to 5pm Monday to Friday,
@@ -3859,7 +4002,7 @@ style='mso-bookmark:_Toc317835030'><span style='mso-bookmark:_Toc317835284'><spa
 style='mso-bookmark:_Toc317836058'><span style='mso-bookmark:_Toc318896195'><span
 style='mso-bookmark:_Toc318896778'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>4<span style='font:7.0pt "Times New Roman"'>      
+Ignore'>4<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Getting Started</span></span></span></span></span></span></span></a></h1>
 
 <p class=MsoNormal>The following Quick Start Guide should help you get started
@@ -3875,7 +4018,7 @@ style='mso-bookmark:_Toc317835031'><span style='mso-bookmark:_Toc317835285'><spa
 style='mso-bookmark:_Toc317836059'><span style='mso-bookmark:_Toc318896196'><span
 style='mso-bookmark:_Toc318896779'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>4.1<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>ConfigNOW
+Ignore'>4.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>ConfigNOW
 Quick Start Guide – Windows</span></span></span></span></span></span></span></span></a></h2>
 
 <h3><a name="_Toc318896780"></a><a name="_Toc318896197"></a><a
@@ -3887,7 +4030,7 @@ style='mso-bookmark:_Toc317835032'><span style='mso-bookmark:_Toc317835286'><spa
 style='mso-bookmark:_Toc317836060'><span style='mso-bookmark:_Toc318896197'><span
 style='mso-bookmark:_Toc318896780'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>4.1.1<span style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Prerequisites</span></span></span></span></span></span></span></span></a></h3>
+Ignore'>4.1.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Prerequisites</span></span></span></span></span></span></span></span></a></h3>
 
 <p class=MsoNormal>You need to have the following software installed on your
 system before using the rest of this guide:</p>
@@ -3896,7 +4039,7 @@ system before using the rest of this guide:</p>
 0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l25 level1 lfo21'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>A Java runtime - see <a
 href="http://www.java.com">www.java.com</a> for details on how to install Java.
 To remain consistent with the Fusion Middleware products supported by
@@ -3909,7 +4052,7 @@ Java JDK will do fine.</p>
 0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l25 level1 lfo21'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>WebLogic Server - see <a
 href="http://www.oracle.com/technetwork/middleware/fusion-middleware/downloads/index.html">www.oracle.com/technetwork/middleware/fusion-middleware/downloads/index.html</a>
 for details on how to install WebLogic Server.</p>
@@ -3918,7 +4061,7 @@ for details on how to install WebLogic Server.</p>
 name="_Toc318896198"></a><a name="_Toc318896781"></a><![if !supportLists]><span
 style='mso-bookmark:_Toc318896782'><span style='mso-bookmark:_Toc318896199'><span
 style='mso-fareast-font-family:"Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span
-style='mso-list:Ignore'>4.1.2<span style='font:7.0pt "Times New Roman"'>   
+style='mso-list:Ignore'>4.1.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;
 </span></span></span></span></span><![endif]><span style='mso-bookmark:_Toc318896782'><span
 style='mso-bookmark:_Toc318896199'>Downloading ConfigNOW</span></span></h3>
 
@@ -3926,13 +4069,13 @@ style='mso-bookmark:_Toc318896199'>Downloading ConfigNOW</span></span></h3>
 required if you have not been provided a copy of ConfigNOW on CD or some other
 media.<o:p></o:p></i></p>
 
-<p class=MsoListParagraphCxSpFirst><i style='mso-bidi-font-style:normal'><o:p> </o:p></i></p>
+<p class=MsoListParagraphCxSpFirst><i style='mso-bidi-font-style:normal'><o:p>&nbsp;</o:p></i></p>
 
 <p class=MsoListParagraphCxSpMiddle align=left style='margin-top:0cm;
 margin-right:0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l14 level1 lfo22'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Go to the Integral Web Site at <a
 href="http://www.integraltech.com.au">http://www.integraltech.com.au</a></p>
 
@@ -3940,7 +4083,7 @@ href="http://www.integraltech.com.au">http://www.integraltech.com.au</a></p>
 margin-right:0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l14 level1 lfo22'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Create a new account by clicking on the login
 button on the top right hand side of the page</p>
 
@@ -3948,7 +4091,7 @@ button on the top right hand side of the page</p>
 0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l14 level1 lfo22'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Once you have created an account, proceed to the
 download section under the ConfigNOW menu and download the latest release (or
 most appropriate release) of the product</p>
@@ -3958,7 +4101,7 @@ style='font-size:12.0pt;line-height:115%;font-family:"Cambria","serif";
 mso-ascii-theme-font:major-latin;mso-fareast-font-family:"Times New Roman";
 mso-fareast-theme-font:major-fareast;mso-hansi-theme-font:major-latin;
 mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:major-bidi;
-color:#4F81BD;mso-themecolor:accent1'><o:p> </o:p></span></b></a></p>
+color:#4F81BD;mso-themecolor:accent1'><o:p>&nbsp;</o:p></span></b></a></p>
 
 <h3><span style='mso-bookmark:_Toc274739771'><a name="_Toc318896783"></a><a
 name="_Toc318896200"></a><a name="_Toc317836062"></a><a name="_Toc317835288"></a><a
@@ -3968,7 +4111,7 @@ style='mso-bookmark:_Toc317833110'><span style='mso-bookmark:_Toc317835034'><spa
 style='mso-bookmark:_Toc317835288'><span style='mso-bookmark:_Toc317836062'><span
 style='mso-bookmark:_Toc318896200'><span style='mso-bookmark:_Toc318896783'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span
-style='mso-list:Ignore'>4.1.3<span style='font:7.0pt "Times New Roman"'>   
+style='mso-list:Ignore'>4.1.3<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Running </span></span></span></span></span></span></span></a></span><span
 style='mso-bookmark:_Toc317611902'><span style='mso-bookmark:_Toc317833056'><span
 style='mso-bookmark:_Toc317833110'><span style='mso-bookmark:_Toc317835034'><span
@@ -3979,11 +4122,11 @@ style='mso-bookmark:_Toc318896200'><span style='mso-bookmark:_Toc318896783'>Conf
 0cm;margin-bottom:6.0pt;margin-left:35.7pt;mso-add-space:auto;text-align:left;
 text-indent:-17.85pt;mso-list:l2 level1 lfo23'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Start a Windows command prompt and change to
 your ConfigNOW Home directory, eg – </p>
 
-<p class=MsoListParagraphCxSpLast><span style='font-family:"Courier New"'><o:p> </o:p></span></p>
+<p class=MsoListParagraphCxSpLast><span style='font-family:"Courier New"'><o:p>&nbsp;</o:p></span></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -3994,13 +4137,13 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 </div>
 
-<p class=MsoListParagraphCxSpFirst><o:p> </o:p></p>
+<p class=MsoListParagraphCxSpFirst><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpMiddle align=left style='margin-top:0cm;
 margin-right:0cm;margin-bottom:6.0pt;margin-left:35.7pt;mso-add-space:auto;
 text-align:left;text-indent:-17.85pt;mso-list:l2 level1 lfo23'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Type <span style='font-family:"Courier New"'>confignow</span>
 and press enter</p>
 
@@ -4008,7 +4151,7 @@ and press enter</p>
 margin-right:0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l2 level1 lfo23'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>The first time ConfigNOW runs, it builds a cache
 of jar files. You will see a number of messages starting with <span
 class=CodeChar><span style='font-size:10.0pt;mso-bidi-font-size:12.0pt;
@@ -4020,30 +4163,30 @@ happens the first time the product is run.</p>
 margin-right:0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l2 level1 lfo23'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>4.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Finally, you should see a usage message from ConfigNOW
 similar to:</p>
 
 <p class=MsoListParagraphCxSpLast align=left style='margin-top:0cm;margin-right:
-0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left'><o:p> </o:p></p>
+0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left'><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
 text1;mso-border-themetint:128;padding:5.0pt 5.0pt 5.0pt 5.0pt;background:#F2F2F2;
 mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
-<p class=CodeBox>[ConfigNOW] INFO: usage: confignow <command>
-[<environment> <config_file>]</p>
+<p class=CodeBox>[ConfigNOW] INFO: usage: confignow &lt;command&gt;
+[&lt;environment&gt; &lt;config_file&gt;]</p>
 
 </div>
 
-<p class=MsoListParagraphCxSpFirst><o:p> </o:p></p>
+<p class=MsoListParagraphCxSpFirst><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpLast align=left style='margin-top:0cm;margin-right:
 0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l2 level1 lfo23'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>5.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Type <span style='font-size:10.0pt;mso-bidi-font-size:
 12.0pt;font-family:"Courier New"'>confignow help</span> and press enter. This
 will show a list of available commands.</p>
@@ -4057,7 +4200,7 @@ style='mso-bookmark:_Toc317835035'><span style='mso-bookmark:_Toc317835289'><spa
 style='mso-bookmark:_Toc317836063'><span style='mso-bookmark:_Toc318896201'><span
 style='mso-bookmark:_Toc318896784'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>4.1.4<span style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Creating
+Ignore'>4.1.4<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Creating
 a Simple WebLogic Domain</span></span></span></span></span></span></span></span></a></h3>
 
 <p class=MsoNormal>ConfigNOW uses a configuration file to describe the
@@ -4068,22 +4211,22 @@ containing a configuration file called <span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt;font-family:"Courier New"'>simple.properties</span>.<span
 style='mso-spacerun:yes'>  </span>Environments are represented as directories
 under the <span style='font-size:10.0pt;mso-bidi-font-size:12.0pt;font-family:
-"Courier New"'><cfgnow_home>/config</span> directory.</p>
+"Courier New"'>&lt;cfgnow_home&gt;/config</span> directory.</p>
 
-<p class=MsoListParagraphCxSpFirst><o:p> </o:p></p>
+<p class=MsoListParagraphCxSpFirst><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpMiddle align=left style='margin-top:0cm;
 margin-right:0cm;margin-bottom:6.0pt;margin-left:18.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l5 level1 lfo24'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Open the configuration file <span
 class=CodeChar><span style='font-size:10.0pt;mso-bidi-font-size:12.0pt;
-mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin'><cnfgnow_home>/config/local/simple.properties</span></span>
+mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin'>&lt;cnfgnow_home&gt;/config/local/simple.properties</span></span>
 in a text editor and modify the properties as follows:</p>
 
 <p class=MsoListParagraphCxSpLast style='margin-left:0cm;mso-add-space:auto'><b
-style='mso-bidi-font-weight:normal'><o:p> </o:p></b></p>
+style='mso-bidi-font-weight:normal'><o:p>&nbsp;</o:p></b></p>
 
 <table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none;mso-border-alt:solid white .75pt;
@@ -4268,12 +4411,12 @@ style='mso-bidi-font-weight:normal'><o:p> </o:p></b></p>
  </tr>
 </table>
 
-<p class=MsoNormal align=left style='text-align:left'><o:p> </o:p></p>
+<p class=MsoNormal align=left style='text-align:left'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal align=left style='text-align:left'>Notice the first line of
 the configuration file: </p>
 
-<p class=MsoNormal align=left style='text-align:left'><o:p> </o:p></p>
+<p class=MsoNormal align=left style='text-align:left'><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -4285,7 +4428,7 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 </div>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal align=left style='margin-bottom:6.0pt;text-align:left'>This
 tells ConfigNOW to inherit properties from a base configuration file.<span
@@ -4303,7 +4446,7 @@ style='font-size:10.0pt;mso-bidi-font-size:12.0pt;font-family:"Courier New"'>sim
 0cm;margin-bottom:6.0pt;margin-left:18.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l5 level1 lfo24'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Save and close the simple.properties
 configuration file.</p>
 
@@ -4311,7 +4454,7 @@ configuration file.</p>
 0cm;margin-bottom:6.0pt;margin-left:18.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l5 level1 lfo24'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>To start the ConfigNOW tool enter:</p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
@@ -4323,13 +4466,13 @@ mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
 </div>
 
-<p class=Code><o:p> </o:p></p>
+<p class=Code><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpFirst align=left style='margin-top:0cm;margin-right:
 0cm;margin-bottom:6.0pt;margin-left:54.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l24 level1 lfo25'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='font-size:10.0pt;mso-bidi-font-size:
 12.0pt;font-family:"Courier New"'>create_domain</span> is the name of the ConfigNOW
 command to run</p>
@@ -4338,7 +4481,7 @@ command to run</p>
 margin-right:0cm;margin-bottom:6.0pt;margin-left:54.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l24 level1 lfo25'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span class=CodeChar><span style='font-size:
 10.0pt;mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
 minor-latin'>local </span></span>is the name of the environment being
@@ -4348,7 +4491,7 @@ configured</p>
 0cm;margin-bottom:6.0pt;margin-left:54.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l24 level1 lfo25'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='font-size:10.0pt;mso-bidi-font-size:
 12.0pt;font-family:"Courier New"'>simple</span> is the name of the
 configuration file <span class=CodeChar><span style='font-size:10.0pt;
@@ -4363,7 +4506,7 @@ environment.</p>
 margin-bottom:6.0pt;margin-left:18.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l5 level1 lfo24'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>4.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>The domain will be created in an offline state.
 The admin server can be started by running the following Windows command:</p>
 
@@ -4372,12 +4515,12 @@ text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-them
 text1;mso-border-themetint:128;padding:5.0pt 5.0pt 5.0pt 5.0pt;background:#F2F2F2;
 mso-shading:windowtext;mso-pattern:gray-5 auto'>
 
-<p class=CodeBox><wls.domain.dir>\<wls.domain.home>\startWeblogic.cmd</p>
+<p class=CodeBox>&lt;wls.domain.dir&gt;\&lt;wls.domain.home&gt;\startWeblogic.cmd</p>
 
 </div>
 
 <p class=MsoListParagraphCxSpFirst style='margin-left:18.0pt;mso-add-space:
-auto'><o:p> </o:p></p>
+auto'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:18.0pt;mso-add-space:
 auto'>The admin server for the domain can also be started via the <span
@@ -4386,13 +4529,13 @@ command – for more information on this, refer to the <i style='mso-bidi-font-s
 normal'>ConfigNOW Command Reference</i>.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:18.0pt;mso-add-space:
-auto'><o:p> </o:p></p>
+auto'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpMiddle align=left style='margin-top:0cm;
 margin-right:0cm;margin-bottom:6.0pt;margin-left:18.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l5 level1 lfo24'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Light";mso-bidi-font-family:"Futura PT Light"'><span
-style='mso-list:Ignore'>5.<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>The admin server is listening on the default
 port 7001. You can access the console from <a
 href="http://localhost:7001/console"><span class=CodeChar><span
@@ -4404,7 +4547,7 @@ style='mso-spacerun:yes'>  </span>The WebLogic user name and password have been
 set from properties in base template </p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:18.0pt;mso-add-space:
-auto'><o:p> </o:p></p>
+auto'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpLast align=left style='margin-left:1.0cm;
 mso-add-space:auto;text-align:left'><span style='font-size:10.0pt;mso-bidi-font-size:
@@ -4412,7 +4555,7 @@ mso-add-space:auto;text-align:left'><span style='font-size:10.0pt;mso-bidi-font-
 
 <h4><![if !supportLists]><span style='mso-fareast-font-family:"Futura PT Bold";
 mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:Ignore'>4.1.4.1<span
-style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Validating
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Validating
 Creating a Domain</h4>
 
 <p class=MsoNormal>When creating a new domain, there are a number of checks
@@ -4457,7 +4600,7 @@ mso-bidi-font-size:14.0pt;font-family:"Cambria","serif";mso-ascii-theme-font:
 major-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 major-fareast;mso-hansi-theme-font:major-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:major-bidi;color:#365F91;mso-themecolor:accent1;mso-themeshade:
-191'><o:p> </o:p></span></b></a></p>
+191'><o:p>&nbsp;</o:p></span></b></a></p>
 
 <h1><span style='mso-bookmark:_Ref275798977'><a name="_Toc318896785"></a><a
 name="_Toc318896202"></a><a name="_Toc317836064"></a><a name="_Toc317835290"></a><a
@@ -4468,7 +4611,7 @@ _Toc317833112'><span style='mso-bookmark:_Toc317835036'><span style='mso-bookmar
 _Toc317835290'><span style='mso-bookmark:_Toc317836064'><span style='mso-bookmark:
 _Toc318896202'><span style='mso-bookmark:_Toc318896785'><![if !supportLists]><span
 style='mso-fareast-font-family:"Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span
-style='mso-list:Ignore'>5<span style='font:7.0pt "Times New Roman"'>      
+style='mso-list:Ignore'>5<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Extending </span></span></span></span></span></span></span></span></a></span><span
 style='mso-bookmark:_Toc317611904'><span style='mso-bookmark:_Toc317833058'><span
 style='mso-bookmark:_Toc317833112'><span style='mso-bookmark:_Toc317835036'><span
@@ -4503,20 +4646,20 @@ completely customized based on your environment.</p>
 
 <p class=MsoNormal>To achieve this, we use three basic concepts:</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoListParagraphCxSpFirst align=left style='margin-top:0cm;margin-right:
 0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left;
 text-indent:-18.0pt;mso-list:l18 level1 lfo26'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Validators – Which validate configuration files</p>
 
 <p class=MsoListParagraphCxSpMiddle align=left style='margin-top:0cm;
 margin-right:0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l18 level1 lfo26'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Extensions – Allow you to add new commands to
 ConfigNOW</p>
 
@@ -4524,12 +4667,12 @@ ConfigNOW</p>
 margin-right:0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;
 text-align:left;text-indent:-18.0pt;mso-list:l18 level1 lfo26'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>        
+Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Plugins – Allow you to insert logic at key
 points in the inbuilt commands</p>
 
 <p class=MsoListParagraphCxSpLast align=left style='margin-top:0cm;margin-right:
-0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left'><o:p> </o:p></p>
+0cm;margin-bottom:6.0pt;margin-left:36.0pt;mso-add-space:auto;text-align:left'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>ConfigNOW ships with a series of examples for extensions and
 plugins which can be located in the <span class=CodeChar><span
@@ -4546,7 +4689,7 @@ style='mso-bookmark:_Toc317835037'><span style='mso-bookmark:_Toc317835291'><spa
 style='mso-bookmark:_Toc317836065'><span style='mso-bookmark:_Toc318896203'><span
 style='mso-bookmark:_Toc318896786'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>5.1<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>Validators</span></span></span></span></span></span></span></a></h2>
+Ignore'>5.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>Validators</span></span></span></span></span></span></span></a></h2>
 
 <p class=MsoNormal>The purpose of a validator is to validate the contents of
 the properties files that you are passing to ConfigNOW to be executed.</p>
@@ -4572,20 +4715,20 @@ conditions that relate only to a specific command (for example, to check if a
 domain home exists). Command-specific validation should simply be performed by
 the command.</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>The following is a simple validator that shows some of the
 key steps required.</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -4600,7 +4743,7 @@ key steps required.</p>
   gray-5 auto'><b style='mso-bidi-font-weight:normal'>/core/validators/templates.py
   <o:p></o:p></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>from java.io import File</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -4622,7 +4765,7 @@ mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin'>getProperty
 </span>command:</p>
 
 <p class=MsoNormal style='margin-top:6.0pt;margin-right:6.2pt;margin-bottom:
-0cm;margin-left:7.1pt;margin-bottom:.0001pt'><o:p> </o:p></p>
+0cm;margin-left:7.1pt;margin-bottom:.0001pt'><o:p>&nbsp;</o:p></p>
 
 <div style='mso-element:para-border-div;border:solid #7F7F7F 1.0pt;mso-border-themecolor:
 text1;mso-border-themetint:128;mso-border-alt:solid #7F7F7F .5pt;mso-border-themecolor:
@@ -4636,7 +4779,7 @@ domainProperties.getProperty('wls.domain.machines')</p>
 
 </div>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>The role of the validator is simply to validate these
 properties and return an error code if a validation error is found.<span
@@ -4651,7 +4794,7 @@ mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin'> <o:p></o:p>
 
 <p class=MsoNormal><span class=CodeChar><span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-minor-latin'><o:p> </o:p></span></span></p>
+minor-latin'><o:p>&nbsp;</o:p></span></span></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -4667,7 +4810,7 @@ minor-latin'><o:p> </o:p></span></span></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'><b style='mso-bidi-font-weight:normal'>/core/engine/validation_helper.py<o:p></o:p></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>from org.apache.log4j import Logger, PropertyConfigurator</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -4675,7 +4818,7 @@ minor-latin'><o:p> </o:p></span></span></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>def malformed_list_error_msg(propertyName):</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'>log.error('>>> ' + propertyName + ' is malformed.')<span
+  gray-5 auto'>log.error('&gt;&gt;&gt; ' + propertyName + ' is malformed.')<span
   class=CodeBoxChar><b style='mso-bidi-font-weight:normal'><o:p></o:p></b></span></p>
   </div>
   </td>
@@ -4683,7 +4826,7 @@ minor-latin'><o:p> </o:p></span></span></p>
 </table>
 
 <p class=Code><span class=CodeBoxChar><span style='font-size:9.0pt;mso-bidi-font-size:
-11.0pt'><o:p> </o:p></span></span></p>
+11.0pt'><o:p>&nbsp;</o:p></span></span></p>
 
 <p class=MsoNormal>If validation is successful, the run method should return a
 status code of 0. If for some reason a validation error has occurred, a status
@@ -4722,7 +4865,7 @@ style='mso-bookmark:_Toc317835038'><span style='mso-bookmark:_Toc317835292'><spa
 style='mso-bookmark:_Toc317836066'><span style='mso-bookmark:_Toc318896204'><span
 style='mso-bookmark:_Toc318896787'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>5.2<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>Extensions</span></span></span></span></span></span></span></span></a></h2>
+Ignore'>5.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>Extensions</span></span></span></span></span></span></span></span></a></h2>
 
 <p class=MsoNormal>Extensions are mechanisms that allow you to add new commands
 into the ConfigNOW menu that can be executed as part of a build process.<span
@@ -4747,7 +4890,7 @@ style='mso-bookmark:_Toc317835039'><span style='mso-bookmark:_Toc317835293'><spa
 style='mso-bookmark:_Toc317836067'><span style='mso-bookmark:_Toc318896205'><span
 style='mso-bookmark:_Toc318896788'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>5.2.1<span style='font:7.0pt "Times New Roman"'>    </span></span></span><![endif]>Ant
+Ignore'>5.2.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Ant
 or Jython</span></span></span></span></span></span></span></a></h3>
 
 <p class=MsoNormal>When developing extensions for ConfigNOW it is possible to
@@ -4766,7 +4909,7 @@ style='mso-spacerun:yes'>  </span>Consider the example.py file below.</p>
 
 <p class=MsoNormal><span class=CodeChar><span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-minor-latin'><o:p> </o:p></span></span></p>
+minor-latin'><o:p>&nbsp;</o:p></span></span></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -4783,20 +4926,20 @@ minor-latin'><o:p> </o:p></span></span></p>
   gray-5 auto'><b style='mso-bidi-font-weight:normal'>/custom/commands/example.py</b><b
   style='mso-bidi-font-weight:normal'><span style='mso-bidi-font-size:12.0pt'><o:p></o:p></span></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><b style='mso-bidi-font-weight:normal'><o:p> </o:p></b></p>
+  gray-5 auto'><b style='mso-bidi-font-weight:normal'><o:p>&nbsp;</o:p></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>def run(config):</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>    </span>"""This
-  is an example custom command"""</p>
+  gray-5 auto'><span style='mso-spacerun:yes'>    </span>&quot;&quot;&quot;This
+  is an example custom command&quot;&quot;&quot;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'><span style='mso-spacerun:yes'>    </span>log.debug('-- in
   example.py')</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>#<span style='mso-spacerun:yes'>   </span>access properties like
-  this -> config.getProperty('my.property')</p>
+  this -&gt; config.getProperty('my.property')</p>
   </div>
   </td>
  </tr>
@@ -4836,9 +4979,9 @@ ConfigNOW commands. If a command contains a description it will also be availabl
 from the ConfigNOW help menu. If you don’t want particular Ant operations to be
 visible from the help command, then simply don’t set the description.</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -4854,33 +4997,33 @@ visible from the help command, then simply don’t set the description.</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'><b style='mso-bidi-font-weight:normal'>/custom/commands/ant/example_using_ant.xml<o:p></o:p></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-bidi-font-size:12.0pt'><o:p> </o:p></span></p>
+  gray-5 auto'><span style='mso-bidi-font-size:12.0pt'><o:p>&nbsp;</o:p></span></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><project name="example" basedir="."></p>
+  gray-5 auto'>&lt;project name=&quot;example&quot; basedir=&quot;.&quot;&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>    </span><target
-  name="example_using_ant" description="This is an example
-  custom command, using ANT"></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>    </span>&lt;target
+  name=&quot;example_using_ant&quot; description=&quot;This is an example
+  custom command, using ANT&quot;&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>        </span><echo
-  message="hello from ant" /></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>        </span>&lt;echo
+  message=&quot;hello from ant&quot; /&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>        </span><echo
-  message="wls.oracle.home=${wls.oracle.home}" /></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>        </span>&lt;echo
+  message=&quot;wls.oracle.home=${wls.oracle.home}&quot; /&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>    </span></target></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>    </span>&lt;/target&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>    </span><target
-  name="example_using_ant_stay_hidden"></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>    </span>&lt;target
+  name=&quot;example_using_ant_stay_hidden&quot;&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>        </span><echo
-  message="will not show up in the help menu" /></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>        </span>&lt;echo
+  message=&quot;will not show up in the help menu&quot; /&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-spacerun:yes'>    </span></target></p>
+  gray-5 auto'><span style='mso-spacerun:yes'>    </span>&lt;/target&gt;</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'></project></p>
+  gray-5 auto'>&lt;/project&gt;</p>
   </div>
   </td>
  </tr>
@@ -4899,7 +5042,7 @@ style='mso-bookmark:_Toc317835040'><span style='mso-bookmark:_Toc317835294'><spa
 style='mso-bookmark:_Toc317836068'><span style='mso-bookmark:_Toc318896206'><span
 style='mso-bookmark:_Toc318896789'><![if !supportLists]><span style='mso-fareast-font-family:
 "Futura PT Bold";mso-bidi-font-family:"Futura PT Bold"'><span style='mso-list:
-Ignore'>5.3<span style='font:7.0pt "Times New Roman"'>   </span></span></span><![endif]>Plug-ins</span></span></span></span></span></span></span></a></h2>
+Ignore'>5.3<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><![endif]>Plug-ins</span></span></span></span></span></span></span></a></h2>
 
 <p class=MsoNormal>Plug-ins provide a mechanism to allow you to easily extend
 built in commands or custom commands for particular environments or purposes.</p>
@@ -4926,7 +5069,7 @@ style='font-size:10.0pt;mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibr
 mso-fareast-theme-font:minor-latin'>example_using_ant</span></span><span
 style='font-size:10.0pt;font-family:"Courier New"'>.<o:p></o:p></span></p>
 
-<p class=MsoNormal><span style='font-size:10.0pt;font-family:"Courier New"'><o:p> </o:p></span></p>
+<p class=MsoNormal><span style='font-size:10.0pt;font-family:"Courier New"'><o:p>&nbsp;</o:p></span></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -4942,7 +5085,7 @@ style='font-size:10.0pt;font-family:"Courier New"'>.<o:p></o:p></span></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'><b style='mso-bidi-font-weight:normal'>/custom/plugins/example_using_ant_pre.py<o:p></o:p></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><span style='mso-bidi-font-size:12.0pt'><o:p> </o:p></span></p>
+  gray-5 auto'><span style='mso-bidi-font-size:12.0pt'><o:p>&nbsp;</o:p></span></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>def run():</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -4953,20 +5096,20 @@ style='font-size:10.0pt;font-family:"Courier New"'>.<o:p></o:p></span></p>
  </tr>
 </table>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal>The second example shows a Jython script that will be
 executed after the execution of the <span class=CodeChar><span
 style='font-size:10.0pt;mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;
 mso-fareast-theme-font:minor-latin'>example</span></span> command.</p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
@@ -4982,7 +5125,7 @@ mso-fareast-theme-font:minor-latin'>example</span></span> command.</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'><b style='mso-bidi-font-weight:normal'>/custom/plugins/example_post.py<o:p></o:p></b></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
-  gray-5 auto'><o:p> </o:p></p>
+  gray-5 auto'><o:p>&nbsp;</o:p></p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
   gray-5 auto'>def run(config):</p>
   <p class=CodeBox style='background:#F2F2F2;mso-shading:windowtext;mso-pattern:
@@ -5007,14 +5150,14 @@ ConfigNOW.</p>
 <p class=MsoNormal>Plug-ins can also be defined in configuration (the
 environment properties file) by a plug-in point property definition as below:</p>
 
-<p class=Code>plugins.<command name>.<plug-in point>=<plug-in
-name></p>
+<p class=Code>plugins.&lt;command name&gt;.&lt;plug-in point&gt;=&lt;plug-in
+name&gt;</p>
 
 <p class=MsoNormal>where <span class=CodeChar><span style='font-size:10.0pt;
 mso-bidi-font-size:12.0pt;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-minor-latin'><command_name></span></span> is the name of the
-command,<plug-in point> is the plug-in point (typically pre or post)and
-<plug-in name> is the name of the plug-in to execute (or a
+minor-latin'>&lt;command_name&gt;</span></span> is the name of the
+command,&lt;plug-in point&gt; is the plug-in point (typically pre or post)and
+&lt;plug-in name&gt; is the name of the plug-in to execute (or a
 comma-separated list of plug-ins).</p>
 
 <p class=MsoNormal>Defining plug-ins by configuration instead of convention
@@ -5038,12 +5181,12 @@ completed.</p>
 <p class=Code>plugins.create_domain.post=configure_db,configure_nodemanager</p>
 
 <p class=MsoNormal align=left style='margin-top:0cm;margin-right:0cm;
-margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p> </o:p></p>
+margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal align=left style='margin-top:0cm;margin-right:0cm;
-margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p> </o:p></p>
+margin-bottom:10.0pt;margin-left:0cm;text-align:left;line-height:115%'><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p> </o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 </div>
 
