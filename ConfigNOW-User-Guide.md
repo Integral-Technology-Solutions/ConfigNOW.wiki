@@ -2063,7 +2063,7 @@ ul
 	{margin-bottom:0cm;}
 -->
 </style>
-<!--[if gte mso 10]>
+
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -2242,14 +2242,7 @@ AAAAAAAAAAAAAAAEBQAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAAEAAQA8wAAABIGAAAAAA==
   <table cellpadding=0 cellspacing=0 width="100%">
    <tr>
     <td><![endif]>
-    <div>
-    <p class=MsoNormal align=right style='text-align:right'><span
-    style='font-size:24.0pt;font-family:"Futura PT Bold","sans-serif";
-    color:white;mso-themecolor:background1'>User Guide<o:p></o:p></span></p>
-    <p class=MsoNormal align=right style='text-align:right'><span
-    style='font-size:24.0pt;font-family:"Futura PT Bold","sans-serif";
-    color:white;mso-themecolor:background1'>SubLine Tqwo<o:p></o:p></span></p>
-    </div>
+    
     <![if !mso]></td>
    </tr>
   </table>
