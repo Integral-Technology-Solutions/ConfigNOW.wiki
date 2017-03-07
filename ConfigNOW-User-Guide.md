@@ -13,7 +13,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <link rel=File-List href="ConfigNow%20User%20Guide.docx_files/filelist.xml">
 <link rel=Edit-Time-Data href="ConfigNow%20User%20Guide.docx_files/editdata.mso">
 <link rel=OLE-Object-Data href="ConfigNow%20User%20Guide.docx_files/oledata.mso">
-<!--[if !mso]>
+
 <style>
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
@@ -46,7 +46,7 @@ w\:* {behavior:url(#default#VML);}
   <o:RelyOnVML/>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><![endif]-->
+</xml>
 <link rel=dataStoreItem href="ConfigNow%20User%20Guide.docx_files/item0001.xml"
 target="ConfigNow%20User%20Guide.docx_files/props0002.xml">
 <link rel=dataStoreItem href="ConfigNow%20User%20Guide.docx_files/item0003.xml"
@@ -2063,7 +2063,7 @@ ul
 	{margin-bottom:0cm;}
 -->
 </style>
-<!-->
+
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -2110,7 +2110,7 @@ table.MsoTableGrid
 	mso-hansi-theme-font:minor-latin;
 	mso-fareast-language:EN-US;}
 </style>
-<![endif]--><!--[if gte mso 9]><xml>
+<!--[if gte mso 9]><xml>
  <o:shapedefaults v:ext="edit" spidmax="44034"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <o:shapelayout v:ext="edit">
