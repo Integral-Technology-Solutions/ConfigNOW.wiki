@@ -20,7 +20,7 @@ o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
 </style>
-<![endif]--><!--[if gte mso 9]><xml>
+<!--[if gte mso 9]><xml>
  <o:DocumentProperties>
   <o:Author>ctuesley</o:Author>
   <o:Template>Integral word template v3</o:Template>
@@ -43,7 +43,7 @@ w\:* {behavior:url(#default#VML);}
   <o:ContentTypeId dt:dt="string">0x01010051DD38EDD151124F8B546542945B127C</o:ContentTypeId>
  </o:CustomDocumentProperties>
  <o:OfficeDocumentSettings>
-  <o:RelyOnVML/>
+  <o:RelyOnVML/></o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
 </xml><![endif]-->
@@ -2974,9 +2974,7 @@ own commands to ConfigNOW to build specific components of your environment</p>
  </o:OLEObject>
 </xml><![endif]--></p>
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <span style='font-size:11.0pt;mso-bidi-font-size:12.0pt;font-family:"Futura PT Light","sans-serif";
 mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:"Times New Roman";
