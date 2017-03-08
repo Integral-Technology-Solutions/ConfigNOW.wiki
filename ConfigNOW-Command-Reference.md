@@ -1,4 +1,3 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -9,6 +8,7 @@
 </head>
 <body>
 <div id="TOC">
+<p>TABLE OF CONTENTS</p>
 <ul>
 <li><a href="#confignow-command-reference">ConfigNOW Command Reference</a><ul>
 <li><a href="#detailed-command-information">Detailed Command Information</a><ul>
@@ -50,7 +50,6 @@
 </ul></li>
 </ul>
 </div>
-<p>TABLE OF CONTENTS</p>
 <h1 id="confignow-command-reference">ConfigNOW Command Reference</h1>
 <h2 id="detailed-command-information">Detailed Command Information</h2>
 <p>Each command is listed in the following section with parameters and properties used, as well as example output.</p>
