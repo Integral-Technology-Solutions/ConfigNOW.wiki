@@ -12,38 +12,25 @@
 <li><a href="#confignow-command-reference---redhat-and-apache-extensions">ConfigNOW Command Reference - RedHat and Apache Extensions</a><ul>
 <li><a href="#jboss-commands">JBoss commands</a><ul>
 <li><a href="#install_jboss">install_jboss</a></li>
-<li><a href="#section-2"></a></li>
 <li><a href="#add_user">add_user</a></li>
-<li><a href="#section-5"></a></li>
 <li><a href="#start_jboss">start_jboss</a></li>
-<li><a href="#section-8"></a></li>
 <li><a href="#stop_jboss">stop_jboss</a></li>
-<li><a href="#section-11"></a></li>
 <li><a href="#deploy_jboss_app">deploy_jboss_app</a></li>
-<li><a href="#section-14"></a></li>
 <li><a href="#undeploy_jboss_app">undeploy_jboss_app</a></li>
-<li><a href="#section-17"></a></li>
 <li><a href="#list_deployed_apps">list_deployed_apps</a></li>
 <li><a href="#remote_deploy_app">remote_deploy_app</a></li>
 <li><a href="#remote_undeploy_app">remote_undeploy_app</a></li>
 <li><a href="#run_cli">run_cli</a></li>
 <li><a href="#configure_datasource">configure_datasource</a></li>
-<li><a href="#section-28"></a></li>
 </ul></li>
 <li><a href="#fuse-commands">Fuse commands</a><ul>
 <li><a href="#install_fuse">install_fuse</a></li>
-<li><a href="#section-31"></a></li>
 <li><a href="#status_fuse">status_fuse</a></li>
-<li><a href="#section-34"></a></li>
 <li><a href="#stop_fuse">stop_fuse</a></li>
-<li><a href="#section-37"></a></li>
 <li><a href="#start_karaf_session">start_karaf_session</a></li>
-<li><a href="#section-40"></a></li>
 <li><a href="#deploy_fuse_app">deploy_fuse_app</a></li>
-<li><a href="#section-43"></a></li>
 <li><a href="#undeploy_fuse_app">undeploy_fuse_app</a></li>
 <li><a href="#start_fuse">start_fuse</a></li>
-<li><a href="#section-48"></a></li>
 </ul></li>
 <li><a href="#active-mq-commands">Active MQ commands</a><ul>
 <li><a href="#install_activemq">install_activemq</a></li>
@@ -64,7 +51,6 @@
 </ul></li>
 </ul>
 </div>
-<p><img src="media/image2.jpeg" width="793" height="1122" /><img src="media/image3.png" width="793" height="328" /></p>
 <p><span id="_Toc315960551" class="anchor"></span></p>
 <p>TABLE OF CONTENTS</p>
 <h1 id="confignow-command-reference---redhat-and-apache-extensions">ConfigNOW Command Reference - RedHat and Apache Extensions</h1>
