@@ -10,7 +10,7 @@
 <div id="TOC">
 <p>TABLE OF CONTENTS</p>
 <ul>
-<li><a href="#section"></a></li>
+
 <li><a href="#soa-suite-functionality">SOA Suite Functionality</a></li>
 <li><a href="#installing-the-soa-suite-using-confignow">Installing the SOA Suite Using ConfigNOW</a><ul>
 <li><a href="#step-1---install-weblogic-server">Step 1 - Install WebLogic Server</a></li>
@@ -21,7 +21,7 @@
 <li><a href="#soa-suite-composite-deployment">SOA Suite Composite Deployment</a><ul>
 <li><a href="#deploy-a-composite">Deploy a Composite:</a></li>
 <li><a href="#deploy-a-composite-with-a-configuration-plan">Deploy a Composite with a Configuration Plan:</a></li>
-<li><a href="#section-1"></a></li>
+
 <li><a href="#undeploy-a-composite">Undeploy a Composite:</a></li>
 <li><a href="#list-the-deployed-composites">List the Deployed Composites:</a></li>
 </ul></li>
@@ -30,7 +30,7 @@
 <li><a href="#stop-a-composite">Stop a Composite:</a></li>
 <li><a href="#to-activate-a-composite">To Activate a Composite:</a></li>
 <li><a href="#to-retire-a-composite">To Retire a Composite:</a></li>
-<li><a href="#section-2"></a></li>
+
 <li><a href="#set-a-default-revision-for-a-composite">Set a Default Revision for a Composite:</a></li>
 </ul></li>
 </ul>
