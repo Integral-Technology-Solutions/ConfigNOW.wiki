@@ -1,3 +1,5 @@
+[TOC]
+
 # 1 ConfigNOW Command Reference
 ## 1.1 Detailed Command Information
 Each command is listed in the following section with parameters and properties used, as well as example output.
