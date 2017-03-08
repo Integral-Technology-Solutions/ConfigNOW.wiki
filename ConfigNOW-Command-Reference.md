@@ -1,4 +1,3 @@
-[TOC]
 
 # 1 ConfigNOW Command Reference
 ## 1.1 Detailed Command Information
